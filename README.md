@@ -1,5 +1,7 @@
 # PolyUni Room Finder
 
+> **Shut down** in December 2026 at ETH's request: the public site is offline. The code stays here for reference. For study spaces and their live occupancy, see [ETH's workspaces page](https://ethz.ch/students/en/campus/workspaces-for-students.html).
+
 Unofficial ETH Zurich room finder. It shows how full the student study spaces are right now, which lecture and seminar rooms are free (today or any day this week), and sorts everything by walking distance from you.
 
 - **Study spaces**: live occupancy, a forecast of how busy each one usually is (tap a space, pick any weekday), opening hours (including 24/7 access with an ETH card), sockets, noise level, food nearby.
